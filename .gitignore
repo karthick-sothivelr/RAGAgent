@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Vector store (generated data)
+chroma_langchain_db/
+
+# Chainlit internal
+.chainlit/
